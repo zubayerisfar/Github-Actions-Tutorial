@@ -1,0 +1,17 @@
+{
+  "name": "github-actions-test-project",
+  "version": "1.0.0",
+  "description": "A simple Node.js project for testing CI/CD with GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "github-actions",
+    "ci-cd",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT"
+}
